@@ -106,13 +106,13 @@ footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);paddin
       <h2>Shot Peening Coverage Simulator</h2>
       <p class="q">How many passes does a given point need to reach 98 % coverage? <em>Watch dents appear one by one and compare the measured coverage with the model.</em></p>
       <dl>
-        <dt>Inputs</dt><dd>media flow rate ṁ, shot size and log-normal spread, dent radius r, jet size ΔX, traverse speed V</dd>
+        <dt>Inputs</dt><dd>media flow rate ṁ, shot size and log-normal spread, dent radius r, jet size ΔX, traverse speed V, 1 or 2 nozzles with angles θ₁, θ₂ and ψ</dd>
         <dt>Outputs</dt><dd>τ(n) measured vs model, hit-count map, Poisson histogram, passes to 98 %</dd>
       </dl>
       <div class="go">
         <a class="btn" href="https://rkubler.github.io/peening-coverage/">Open the simulator →</a>
         <a class="guide" href="https://rkubler.github.io/peening-coverage/docs/local_coverage_guide.pdf" target="_blank" rel="noopener">User guide (PDF)</a>
-        <span class="ver">v1.5</span>
+        <span class="ver">v1.9</span>
       </div>
     </div>
   </article>
@@ -127,13 +127,13 @@ footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);paddin
       <h2>Extended Shot Peening Coverage Simulator</h2>
       <p class="q">How does the step δ between back-and-forth lines change coverage across the part? <em>Follow the nozzle along a raster path and see where stripes appear.</em></p>
       <dl>
-        <dt>Inputs</dt><dd>same media and jet parameters, plus step δ, uniform, Gaussian or flattened Gaussian jet profile, part size, raster offset</dd>
+        <dt>Inputs</dt><dd>same media and jet parameters, plus step δ, uniform, Gaussian or flattened Gaussian jet profile, 1 or 2 nozzles with angles θ₁, θ₂ and ψ, part size, raster offset</dd>
         <dt>Outputs</dt><dd>coverage map, cross-section λ(y), stripe amplitude, stripe-corrected vs average model, rasters to 98 %</dd>
       </dl>
       <div class="go">
         <a class="btn" href="https://rkubler.github.io/extended-simulator/">Open the simulator →</a>
         <a class="guide" href="https://rkubler.github.io/extended-simulator/docs/extended_simulator_guide.pdf" target="_blank" rel="noopener">User guide (PDF)</a>
-        <span class="ver">v1.7</span>
+        <span class="ver">v2.3</span>
       </div>
     </div>
   </article>
@@ -148,13 +148,13 @@ footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);paddin
       <h2>Cylinder Shot Peening Coverage Simulator</h2>
       <p class="q">How fast should the cylinder turn for a given traverse speed? <em>Watch the jet draw a helix on the rotating surface and see when helical stripes appear.</em></p>
       <dl>
-        <dt>Inputs</dt><dd>same media and jet parameters, plus radius R, length, rotation speed N, traverse speed V along the axis, passes back and forth or in one direction, curvature</dd>
+        <dt>Inputs</dt><dd>same media and jet parameters, plus radius R, length, rotation speed N, traverse speed V along the axis, passes back and forth or in one direction, 1 or 2 nozzles with angles θ₁, θ₂ and ψ, curvature</dd>
         <dt>Outputs</dt><dd>3D view, unrolled coverage map, helix pitch and angle, stripe amplitude, helical stripe vs average model, passes to 98 %</dd>
       </dl>
       <div class="go">
         <a class="btn" href="https://rkubler.github.io/cylinder-coverage/">Open the simulator →</a>
         <a class="guide" href="https://rkubler.github.io/cylinder-coverage/docs/cylinder_simulator_guide.pdf" target="_blank" rel="noopener">User guide (PDF)</a>
-        <span class="ver">v1.5</span>
+        <span class="ver">v2.1</span>
       </div>
     </div>
   </article>
