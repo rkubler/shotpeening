@@ -8,7 +8,7 @@
 <meta name="description" content="Interactive educational simulators of shot peening coverage: local coverage under a fixed jet, coverage of a flat part swept by raster passes, and coverage of a rotating cylinder.">
 <meta name="author" content="Dr Régis Kubler, Arts et Métiers Institute of Technology">
 <meta property="og:title" content="Peening Coverage Simulators">
-<meta property="og:description" content="Two interactive simulators: local coverage, and coverage on a part with raster passes.">
+<meta property="og:description" content="Two interactive simulators: local coverage, and coverage on a flat part with raster passes.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5a96'/%3E%3Crect y='40' width='64' height='24' fill='%23c9d2dc'/%3E%3Ccircle cx='22' cy='22' r='7' fill='%23fff'/%3E%3Ccircle cx='42' cy='14' r='6' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -123,7 +123,7 @@ footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);paddin
       <span class="scale">part 100 × 100 mm · step δ = 15 mm</span>
     </a>
     <div class="body">
-      <p class="eyebrow">Coverage on a part</p>
+      <p class="eyebrow">Coverage on a flat part</p>
       <h2>Extended Shot Peening Coverage Simulator</h2>
       <p class="q">How does the step δ between back-and-forth lines change coverage across the part? <em>Follow the nozzle along a raster path and see where stripes appear.</em></p>
       <dl>
@@ -164,7 +164,7 @@ footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);paddin
   <h3 id="which">Which one to use</h3>
   <div class="tablebox">
     <table>
-      <thead><tr><th scope="col"></th><th scope="col">Local coverage</th><th scope="col">Coverage on a part</th><th scope="col">Coverage on a cylinder</th></tr></thead>
+      <thead><tr><th scope="col"></th><th scope="col">Local coverage</th><th scope="col">Coverage on a flat part</th><th scope="col">Coverage on a cylinder</th></tr></thead>
       <tbody>
         <tr><th scope="row">Scale</th><td>a few hundred µm, individual dents</td><td>whole part, tens of mm</td><td>whole cylinder surface, radius 5 to 500 mm</td></tr>
         <tr><th scope="row">Jet path</th><td>repeated passes over the same line</td><td>back-and-forth lines with step δ</td><td>helix of pitch p = 60·V/N on the rotating surface</td></tr>
